@@ -1,3 +1,26 @@
 html{
     background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUSqiD05fdsVMRsq2FYbZZuOZGBfbF4yCNfFC3XZw6ag&s=10")
 }
+
+.Title{
+    padding-top:10px;
+    padding-bottom:10px;
+    padding-right:10px;
+    padding-left:10px;
+
+    width:fit-content;
+    margin:auto;
+    background-color:aliceblue;
+}
+
+.buttonGrid{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+
+}
+
+.buttonGrid button{
+    background-color:aqua;
+    border-radius:15px;
+}
