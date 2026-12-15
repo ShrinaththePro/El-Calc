@@ -18,6 +18,13 @@ html{
     grid-template-columns: 1fr 1fr 1fr 1fr;
     grid-template-rows: 1fr 1fr;
 
+    text-align:center;
+    
+    align-items: center;
+    gap:15px;
+    background-color:purple;
+    padding:15px;
+    border-radius:15px;
 }
 
 .buttonGrid button{
