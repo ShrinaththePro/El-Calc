@@ -16,6 +16,9 @@ function click1(num){
     else{
         currentStack += num;
     }
+function click2(){
+    currentStack = 0
+}
 
 const button1 = document.getElementById("btn1");
 const button2 = document.getElementById("btn2");
@@ -49,4 +52,4 @@ buttonMinus.addEventListener("click", () => {click1("-")});
 buttonMultiply.addEventListener("click", () => {click1("*")});
 buttonDivide.addEventListener("click", () => {click1("/")});
 buttonEqual.addEventListener()
-buttonC.addEventListener()
+buttonC.addEventListener("click", click2);
