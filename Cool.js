@@ -1,24 +1,17 @@
-const currentStack 
+let currentStack = "";
 
 function click1(num){
-    if (num === "-" ){
-        currentStack += -
-    }
-    else if (num === "+" ){
-        currentStack += +
-    }
-    else if (num === "/" ){
-        currentStack += /
-    }
-    else if (num === "*"){
-        currentStack += *
-    }
-    else{
-        currentStack += num;
-    }
-function click2(){
-    currentStack = 0
+     currentStack += num;
 }
+
+function clear(){
+    currentStack = "";
+}
+
+function equal(){
+    x = eval(currentStack)
+    alert(x)
+} 
 
 const button1 = document.getElementById("btn1");
 const button2 = document.getElementById("btn2");
