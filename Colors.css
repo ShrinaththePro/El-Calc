@@ -17,6 +17,7 @@ html{
     display:grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     grid-template-rows: 1fr 1fr;
+    width:150px;
 
     text-align:center;
     
@@ -29,5 +30,5 @@ html{
 
 .buttonGrid button{
     background-color:aqua;
-    border-radius:15px;
+    border-radius:15px
 }
